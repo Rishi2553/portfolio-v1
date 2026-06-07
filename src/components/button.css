@@ -1,0 +1,80 @@
+.corner-btn {
+  position: fixed;
+  width: clamp(100px, 14vw, 170px);
+  min-width: 80px;
+  max-width: 170px;
+  height: clamp(100px, 14vw, 170px);
+  min-height: 80px;
+  max-height: 170px;
+  color: #fff;
+  font-size: clamp(0.85em, 1.2vw, 1em);
+  font-family: 'Roboto', sans-serif;
+  border: none;
+  box-sizing: border-box;
+  z-index: 99;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: clamp(10px, 1.2vw, 16px) clamp(8px, 1vw, 14px);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.16);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  filter: brightness(1);
+  background: #3b82f6;
+}
+
+.corner-btn button {
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+  min-width: 100%;
+  min-height: 100%;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Top Left */
+.corner-btn.top-left {
+  top: 12px;
+  left: 12px;
+  border-radius: 0 0 100% 0;
+  background: #3b82f6;
+}
+
+/* Top Right */
+.corner-btn.top-right {
+  top: 12px;
+  right: 12px;
+  border-radius: 0 0 0 100%;
+  text-align: center;
+  padding: clamp(10px, 1.2vw, 16px) clamp(8px, 1vw, 14px) clamp(10px, 1.2vw, 16px) clamp(8px, 1vw, 14px);
+}
+
+.corner-btn.bottom-left {
+  bottom: 12px;
+  left: 12px;
+  border-radius: 0 100% 0 0;
+  padding: clamp(8px, 1vw, 14px) clamp(10px, 1.2vw, 16px) clamp(10px, 1.2vw, 16px) clamp(8px, 1vw, 14px);
+}
+
+/* Bottom Right */
+.corner-btn.bottom-right {
+  bottom: 12px;
+  right: 12px;
+  border-radius: 100% 0 0 0;
+  padding: clamp(8px, 1vw, 14px) clamp(8px, 1vw, 14px) clamp(10px, 1.2vw, 16px) clamp(10px, 1.2vw, 16px);
+}
+
+/* Hover effect */
+.corner-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+  filter: brightness(1.25);
+  font-size: 1em;
+  z-index: 10;
+}
