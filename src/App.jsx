@@ -3,16 +3,40 @@ import RightCornerButton from './components/rightButton'
 import Profile from './components/profile'
 import './App.css'
 import { useState } from 'react'
+import phoneLogo from './assets/logo/phone.png'
+import mailLogo from './assets/logo/mail.png'
+import locationLogo from './assets/logo/location.png'
+import linkedinLogo from './assets/logo/linkedin.png'
+import githubLogo from './assets/logo/github.png'
+import leetcodeLogo from './assets/logo/leetcode.png'
 
 const CONTENT = {
   contacts: (
     <div className="contact-box">
-      <div className="contact-item"><span>Phone:</span><span>9941796850</span></div>
-      <div className="contact-item"><span>Email:</span><a href="mailto:rishipanneerselvam@gmail.com">rishipanneerselvam@gmail.com</a></div>
-      <div className="contact-item"><span>Location:</span><span>Chennai</span></div>
-      <div className="contact-item"><span>LinkedIn:</span><a href="https://www.linkedin.com/in/rishi-panneerselvam/" target="_blank" rel="noreferrer">Rishi Panneerselvam</a></div>
-      <div className="contact-item"><span>GitHub:</span><a href="https://github.com/Rishi2553" target="_blank" rel="noreferrer">Rishi2553</a></div>
-      <div className="contact-item"><span>LeetCode:</span><a href="https://leetcode.com/u/Rishi2553/" target="_blank" rel="noreferrer">Rishi2553</a></div>
+      <div className="contact-item">
+        <img className="contact-logo" src={phoneLogo} alt="Phone" />
+        <span>9941796850</span>
+      </div>
+      <div className="contact-item">
+        <img className="contact-logo" src={mailLogo} alt="Email" />
+        <a href="mailto:rishipanneerselvam@gmail.com">rishipanneerselvam@gmail.com</a>
+      </div>
+      <div className="contact-item">
+        <img className="contact-logo" src={locationLogo} alt="Location" />
+        <span>Chennai</span>
+      </div>
+      <div className="contact-item">
+        <img className="contact-logo" src={linkedinLogo} alt="LinkedIn" />
+        <a href="https://www.linkedin.com/in/rishi-panneerselvam/" target="_blank" rel="noreferrer">Rishi Panneerselvam</a>
+      </div>
+      <div className="contact-item">
+        <img className="contact-logo" src={githubLogo} alt="GitHub" />
+        <a href="https://github.com/Rishi2553" target="_blank" rel="noreferrer">Rishi2553</a>
+      </div>
+      <div className="contact-item">
+        <img className="contact-logo" src={leetcodeLogo} alt="LeetCode" />
+        <a href="https://leetcode.com/u/Rishi2553/" target="_blank" rel="noreferrer">Rishi2553</a>
+      </div>
     </div>
   ),
   education: (
