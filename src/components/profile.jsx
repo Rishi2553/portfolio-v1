@@ -8,35 +8,25 @@ function Profile({ active, content, onClose }) {
 
   return (
     <div className={`profile ${active ? 'has-box' : ''}`}>
-      {!active ? (
-        <div className="profile-photo-only">
+      <div className={`profile-shell ${active ? 'has-box' : ''}`}>
+        <div className="profile-column profile-column-photo">
           <div className="profile-container">
             <div className="profile-photo">
               <img src={profileImage} alt="Profile Photo"></img>
             </div>
           </div>
         </div>
-      ) : (
-        <div className="profile-shell profile-shell-open">
-          <div className="profile-column profile-column-photo">
-            <div className="profile-container">
-              <div className="profile-photo">
-                <img src={profileImage} alt="Profile Photo"></img>
-              </div>
-            </div>
-          </div>
 
-          <div className="profile-column profile-column-content">
-            <InfoCard
-              title={title}
-              className="profile-text-box-single open"
-              onClose={onClose}
-            >
-              {content}
-            </InfoCard>
-          </div>
+        <div className="profile-column profile-column-content">
+          <InfoCard
+            title={title}
+            className={`profile-text-box-single ${active ? 'open' : 'closed'}`}
+            onClose={onClose}
+          >
+            {content}
+          </InfoCard>
         </div>
-      )}
+      </div>
     </div>
   );
 }
