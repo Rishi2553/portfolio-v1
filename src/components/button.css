@@ -1,10 +1,10 @@
 .corner-btn {
   position: fixed;
-  width: clamp(100px, 14vw, 170px);
-  min-width: 80px;
+  width: clamp(80px, 12vw, 170px);
+  min-width: 72px;
   max-width: 170px;
-  height: clamp(100px, 14vw, 170px);
-  min-height: 80px;
+  height: clamp(80px, 12vw, 170px);
+  min-height: 72px;
   max-height: 170px;
   color: #fff;
   font-size: clamp(0.85em, 1.2vw, 1em);
@@ -25,47 +25,34 @@
   background: #3b82f6;
 }
 
-.corner-btn button {
-  flex: 1 1 auto;
-  width: 100%;
-  height: 100%;
-  min-width: 100%;
-  min-height: 100%;
-  border: none;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  cursor: pointer;
-}
-
 /* Top Left */
 .corner-btn.top-left {
-  top: 12px;
-  left: 12px;
+  top: 0;
+  left: 0;
   border-radius: 0 0 100% 0;
   background: #3b82f6;
 }
 
 /* Top Right */
 .corner-btn.top-right {
-  top: 12px;
-  right: 12px;
+  top: 0;
+  right: 0;
   border-radius: 0 0 0 100%;
   text-align: center;
   padding: clamp(10px, 1.2vw, 16px) clamp(8px, 1vw, 14px) clamp(10px, 1.2vw, 16px) clamp(8px, 1vw, 14px);
 }
 
 .corner-btn.bottom-left {
-  bottom: 12px;
-  left: 12px;
+  bottom: 0;
+  left: 0;
   border-radius: 0 100% 0 0;
   padding: clamp(8px, 1vw, 14px) clamp(10px, 1.2vw, 16px) clamp(10px, 1.2vw, 16px) clamp(8px, 1vw, 14px);
 }
 
 /* Bottom Right */
 .corner-btn.bottom-right {
-  bottom: 12px;
-  right: 12px;
+  bottom: 0;
+  right: 0;
   border-radius: 100% 0 0 0;
   padding: clamp(8px, 1vw, 14px) clamp(8px, 1vw, 14px) clamp(10px, 1.2vw, 16px) clamp(10px, 1.2vw, 16px);
 }
@@ -77,4 +64,48 @@
   filter: brightness(1.25);
   font-size: 1em;
   z-index: 10;
+}
+
+.side-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: fit-content;
+  align-items: center;
+}
+
+.action-btn {
+  width: min(160px, 100%);
+  min-height: 54px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 18px;
+  background: #3b82f6;
+  color: #fff;
+  font: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.14);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+@media (max-width: 900px) {
+  .corner-btn {
+    width: clamp(72px, 16vw, 140px);
+    height: clamp(72px, 16vw, 140px);
+    font-size: clamp(0.75em, 1.8vw, 0.95em);
+  }
+}
+
+@media (max-width: 600px) {
+  .corner-btn {
+    width: clamp(64px, 22vw, 120px);
+    height: clamp(64px, 22vw, 120px);
+    font-size: clamp(0.7em, 2.8vw, 0.9em);
+  }
 }
