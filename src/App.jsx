@@ -77,29 +77,46 @@ const CONTENT = {
   projects: (
     <div className="projects-box">
       <div className="project-item">
-        <a href="https://github.com/orgs/Bus-Plus/repositories" target="_blank" rel="noreferrer">BusTrackPlus</a>
+        <a className="project-tittle" href="https://github.com/orgs/Bus-Plus/repositories" target="_blank" rel="noreferrer">BusTrackPlus</a>
         <div className="project-tech-stack"><strong>Tech Stack:</strong> Flutter, Dart, Firebase Firestore, Java, Spring Boot, Microservices Architecture, MySQL.</div>
         <div className="project-overview"><strong>Overview:</strong> Built a scalable bus management system using Flutter and Firebase.</div>
       </div>
     </div>
   )
 }
+const MESSAGE_DATA = {
+  contacts: 'Here are my contact details. Feel free to reach out for collaboration or opportunities.',
+  projects: 'Here are some of my projects. For more, please visit my GitHub profile in the Contacts section.',
+  education: 'Here is an overview of my educational background and qualifications.',
+  experience: 'Here is a summary of my professional work experience.'
+};
 
 function App() {
-  const [active, setActive] = useState(null)
+  const [active, setActive] = useState(null);
+  const [lastActive, setLastActive] = useState(null);
+
+  const handleSelect = (id) => {
+    setActive(id);
+    setLastActive(id);
+  };
+  
 
   return (
     <div className="page-grid">
       <div className="page-column left-column">
-        <LeftCornerButton onSelect={setActive} />
+        <LeftCornerButton onSelect={handleSelect} />
       </div>
 
       <div className="page-column center-column">
-        <Profile active={active} content={active ? CONTENT[active] : null} onClose={() => setActive(null)} />
+        <Profile 
+          active={active} 
+          content={active ? CONTENT[lastActive] : null} 
+          message={active ? MESSAGE_DATA[lastActive] : "Hi, I'm Rishi"}
+          onClose={() => setActive(null)} />
       </div>
 
       <div className="page-column right-column">
-        <RightCornerButton onSelect={setActive} />
+        <RightCornerButton onSelect={handleSelect} />
       </div>
     </div>
   )

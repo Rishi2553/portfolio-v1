@@ -25,6 +25,7 @@ body {
   height: 100%;
   overflow: hidden;
   flex-wrap: wrap;
+  /* min-width: 340px; */
 }
 
 .page-column {
@@ -82,10 +83,10 @@ body {
 .contact-item {
   align-items: center;
   flex-direction: row;
-  gap: 12px;
+  gap: 6px;
   min-height: 52px;
-  margin: 8px 0;
-  padding: 12px 14px;
+  /* margin: 8px 0; */
+  /* padding: 12px 14px; */
 }
 
 .contact-logo {
@@ -131,6 +132,12 @@ body {
 .experience-company,
 .project-link {
   font-weight: 700;
+  color: #000;
+}
+
+.project-tittle {
+  font-weight: 700;
+  color: #000;
 }
 
 .education-institution,
@@ -143,6 +150,7 @@ body {
 .project-overview,
 .contact-item span {
   font-weight: 400;
+  color: #000;
 }
 
 .project-tech-stack,
